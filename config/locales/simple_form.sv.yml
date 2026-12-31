@@ -162,7 +162,7 @@ sv:
         text: Kan struktureras med Markdown syntax.
       terms_of_service_generator:
         admin_email: Juridiska meddelanden inkluderar motanmälningar, domstolsbeslut, begäran om borttagning och begäran från brottsbekämpande myndigheter.
-        arbitration_address: Ovan kan vara samma som fysisk adress, eller “N/A” om du använder e-post.
+        arbitration_address: Kan vara samma som den fysiska adressen ovan, eller ”N/A” om du använder e-post.
         arbitration_website: Kan vara ett webbforum, eller ”N/A” om du använder e-post.
         choice_of_law: Stad, region, territorium eller stat där det är de interna lagar som ska styra samtliga krav.
         dmca_address: För amerikanska operatörer, använd den adress som är registrerad i DMCA:s katalog över utsedda agenter. En P.O. Box-lista finns tillgänglig på begäran; använd DMCA:s begäran om undantag för postbox för att mejla Copyright Office och förklara att du är en hembaserad innehållsmoderator som fruktar hämnd eller vedergällning för dina handlingar och behöver använda en P.O. Box för att ta bort din hemadress från offentlig visning.

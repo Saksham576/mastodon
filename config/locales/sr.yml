@@ -306,6 +306,8 @@ sr:
       unpublish: Повуци објаву
       unpublished_msg: Објава саопштења је успешно повучена!
       updated_msg: Саопштење је успешно ажурирано!
+    collections:
+      accounts: Налози
     critical_update_pending: Критично ажурирање је на чекању
     custom_emojis:
       assign_category: Додели категорију
@@ -446,6 +448,11 @@ sr:
       resolved_dns_records_hint_html: Име домена се претвара у следеће MX домене, који су напослетку одговорни за прихватање е-поште. Блокирање MX домена ће блокирати регистрације са сваке адресе е-поште која користи тај MX домен, чак и у случају када се видљиво име домена разликује. <strong>Водите рачуна о томе да не блокирате главне добављаче е-поште.</strong>
       resolved_through_html: Преусмерено кроз %{domain}
       title: Блокирани домени е-поште
+    email_subscriptions:
+      accounts:
+        account: Налог
+      roles:
+        accounts: Налози
     export_domain_allows:
       new:
         title: Увези дозвољене домене
@@ -665,7 +672,7 @@ sr:
       unknown_action_msg: 'Непозната радња: %{action}'
       unresolved: Нерешене
       updated_at: Ажурирана
-      view_profile: Погледај профил
+      view_profile: Прикажи профил
     roles:
       add_new: Додај улогу
       assigned_users:
@@ -766,6 +773,8 @@ sr:
         all: Свима
         disabled: Никоме
         users: Пријављеним локалним корисницима
+      external:
+        privacy: Приватност
       registrations:
         moderation_recommandation: Уверите се да имате адекватан и реактиван модераторски тим пре него што отворите регистрацију за све!
         preamble: Контролишите ко сме да направи налог на Вашем серверу.
@@ -981,7 +990,7 @@ sr:
     salutation: Поштовани %{name},
     unsubscribe: Одјави се
     view: 'Погледај:'
-    view_profile: Погледај налог
+    view_profile: Прикажи профил
     view_status: Погледај статус
   applications:
     created: Апликација успешно направљена
@@ -1388,9 +1397,9 @@ sr:
     poll:
       subject: Анкета корисника %{name} се завршила
     reblog:
-      body: "%{name} Вам је подржао/ла статус:"
+      body: 'Корисник %{name} је појачао вашу објаву:'
       subject: "%{name} је подржао/ла Ваш статус"
-      title: Нова подршка
+      title: Ново појачавање
     status:
       subject: "%{name} jе управо поставио/-ла објаву"
     update:
@@ -1547,6 +1556,7 @@ sr:
     import: Увоз
     import_and_export: Увоз и извоз
     migrate: Пребацивање налога
+    notifications: Обавештења е-поштом
     preferences: Поставке
     profile: Јавни профил
     relationships: Праћења и пратиоци
@@ -1581,7 +1591,7 @@ sr:
         few: "%{count} видео записа"
         one: "%{count} видео запис"
         other: "%{count} видео записа"
-    boosted_from_html: Подржано од %{acct_link}
+    boosted_from_html: Појачано са %{acct_link}
     content_warning: 'Упозорење на садржај: %{warning}'
     default_language: Исто као језик окружења
     disallowed_hashtags:
@@ -1596,7 +1606,7 @@ sr:
       direct: Објаве које су видљиве само поменутим корисницима не могу бити прикачене
       limit: Већ сте закачили максималан број објава
       ownership: Туђа објава се не може закачити
-      reblog: Подршка не може да се прикачи
+      reblog: Појачавање не може да се закачи
     title: "%{name}: „%{quote}”"
     visibilities:
       public: Јавно
@@ -1605,7 +1615,7 @@ sr:
     enabled_hint: Аутоматски брише ваше објаве када достигну одређени старосни праг, осим ако се не подударају са једним од изузетака у наставку
     exceptions: Изузеци
     ignore_favs: Игнориши омиљене
-    ignore_reblogs: Игнориши подржавања
+    ignore_reblogs: Игнориши појачавања
     interaction_exceptions: Изузеци засновани на интеракцијама
     keep_direct: Задржи директне поруке
     keep_direct_hint: Не брише ниједну од ваших директних порука
@@ -1631,8 +1641,8 @@ sr:
     min_age_label: Старосни праг
     min_favs: Задржи објаве означене као омиљене најмање
     min_favs_hint: Не брише ниједну вашу објаву која је добила најмање овај број омиљених. Оставите празно за брисање објава без обзира на њихов број омиљених
-    min_reblogs: Задржи објаве подржане барем
-    min_reblogs_hint: Не брише ниједну вашу објаву која је била подржана најмање оволико пута. Оставите празно за брисање објава без обзира на њихов број подржавања
+    min_reblogs: Задржи објаве појачаним најмање
+    min_reblogs_hint: Не брише ниједну вашу објаву која је била појачана најмање оволико пута. Оставите празно за брисање објава без обзира на њихов број појачавања
   stream_entries:
     sensitive_content: Осетљив садржај
   strikes:
@@ -1734,7 +1744,7 @@ sr:
       checklist_subtitle: 'Започнимо на овој новој друштвеној граници:'
       checklist_title: Кораци добродошлице
       edit_profile_action: Персонализујте
-      edit_profile_step: Повећајте своје интеракције тако што ћете имати свеобухватан профил.
+      edit_profile_step: Подстакните интеракције тако што ћете детаљно уредити свој профил.
       edit_profile_title: Персонализујте свој профил
       explanation: Ево неколико савета за почетак
       feature_action: Сазнајте више
